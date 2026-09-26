@@ -8,15 +8,15 @@
 }
 
 :root {
-    --main-padding: 2.5rem;
+    --spacing: 2.5rem;
     --font: "JetBrains Mono", monospace;
     --font-color: #4A4947;
-    --font-size: 1.4rem;
+    --font-size: 1.5rem;
     --header-size: 3rem;
     --background-color: #FAF7F0;
     --shadow-color: #D8D2C2;
     --link-style: none;
-    --hover: ;
+    --hover: #B17457;
 }
 
 .jetbrains-mono-variable-font {
@@ -31,9 +31,9 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-
-    gap: var(--main-padding);
-    padding: var(--main-padding);
+    gap: var(--spacing);
+    padding: var(--spacing);
+    margin-bottom: var(--spacing);
     background: var(--background-color);
     font-size: var(--font-size);
     box-shadow: 0 5px 5px var(--shadow-color);
@@ -48,6 +48,25 @@
 .logo-and-navbar a:visited {
     color: var(--font-color);
     background: var(--background-color);
+}
+
+.logo-and-navbar > h1,
+.logo-and-navbar > .navbar > a {
+    transition: transform 0.2s ease-in-out;
+}
+
+.logo-and-navbar > .navbar > a {
+    display: inline-block;
+}
+
+.logo-and-navbar > .navbar > a:hover,
+.logo-and-navbar > h1 > a:hover {
+    color: var(--hover);
+}
+
+.logo-and-navbar > .navbar > a:active,
+.logo-and-navbar > h1:active {
+    transform: scale(0.96);
 }
 
 .logo-and-navbar h1 {
@@ -70,3 +89,38 @@
     }
 }
 
+.content {
+    display: grid;
+    justify-items: center;  
+    grid-template-columns: 1fr 1fr;
+    row-gap: 5rem;
+}
+
+.content h1 {
+    grid-column: 1 / -1;
+}
+
+.projects {
+    grid-column: 1 / -1;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    column-gap: 3rem;
+    row-gap: 3rem;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.project-cards {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    width: 23rem;
+    height: 30rem;
+    padding: 1rem;
+    border: 2px solid #4A4947;
+    text-align: center;
+    font-weight: bold;
+    font-size: var(--font-size);
+    border-radius: 15px;
+}
