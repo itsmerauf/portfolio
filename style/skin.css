@@ -2,14 +2,22 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: "JetBrains Mono", monospace;
+    font-family: var(--font);
+    background: var(--background-color);
+    color: var(--font-color);
 }
 
-::selection {
-    background-color: #3b3b3b;
-    color: white;
+:root {
+    --main-padding: 2.5rem;
+    --font: "JetBrains Mono", monospace;
+    --font-color: #4A4947;
+    --font-size: 1.4rem;
+    --header-size: 3rem;
+    --background-color: #FAF7F0;
+    --shadow-color: #D8D2C2;
+    --link-style: none;
+    --hover: ;
 }
-
 
 .jetbrains-mono-variable-font {
   font-family: "JetBrains Mono", monospace;
@@ -18,23 +26,33 @@
   font-style: normal;
 }
 
-.logoAndNavbar {
+.logo-and-navbar {
     display: flex;
-    flex-wrap: wrap;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 2rem;
-    padding: 2rem 1rem;
+
+    gap: var(--main-padding);
+    padding: var(--main-padding);
+    background: var(--background-color);
+    font-size: var(--font-size);
+    box-shadow: 0 5px 5px var(--shadow-color);
 }
 
-.logoAndNavbar {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: white;
+.logo-and-navbar a:link {
+    text-decoration: none;
+    color: var(--font-color);
+    background: var(--background-color);
 }
 
+.logo-and-navbar a:visited {
+    color: var(--font-color);
+    background: var(--background-color);
+}
+
+.logo-and-navbar h1 {
+    font-size: var(--header-size);
+}
 
 .cursor {
     display: inline-block;
@@ -51,66 +69,4 @@
         opacity: 0;
     }
 }
-
-.navBar {
-    display: inherit;   
-    justify-content: space-between;
-    gap: 2rem;
-    padding-top: 2rem;
-    font-size: 1.5rem;
-}
-
-.navbar a.active {
-    color: black;
-    font-weight: bold;
-}
-
-a {
-  color: black;
-  text-decoration: none;
-  font-weight: 400;
-}
-
-a:active {
-  color: #3b3b3b;
-  font-weight: bold;
-}
-
-a:hover {
-  color: #3b3b3b;
-}
-
-a.logo {
-  font-size: 3rem;
-  font-weight: bold;
-}
-
-a.logo:hover {
-  color: black;
-}
-
-.content {
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 2rem;
-    padding: 2rem 2rem;
-}
-
-.content h1 {
-    font-size: 2rem;
-    text-align: center;
-}
-
-.content p {
-    font-size: 1.5rem;
-    text-align: justify;
-    text-indent: 55px;
-    max-width: 50%;
-    line-height: 1.5;
-}
-
-
 
