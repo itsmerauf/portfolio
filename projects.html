@@ -8,17 +8,30 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <title>Welcome to My Portfolio</title>
+    <title>Projects | Rauf Khayrullaev</title>
 </head>
 <body>
-   <section class="logoAndNavbar">
-    <h1><a class="logo" href="./skeleton.html">{...rauf}</a><span class="cursor"></span></h1>
-    <span class="navBar">
-        <a href="./skeleton.html">[ [home],</a>
-        <a href="./about.html">[about],</a>
-        <a href="./projects.html">[projects],</a>
-        <a href="./contact.html">[contact] ]</a>
-    </span>
-   </section>
+    <header class="site-header">
+        <p class="brand"><a class="logo" href="./skeleton.html">{...rauf}</a><span class="cursor" aria-hidden="true"></span></p>
+        <nav class="navbar" aria-label="Main">
+            <a href="./skeleton.html">[ "home",</a>
+            <a href="./about.html">"about",</a>
+            <a href="./projects.html" aria-current="page">"projects",</a>
+            <a href="./contact.html">"contact" ]</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <h1>Projects</h1>
+
+        <div class="projects">
+            <!-- TODO: one card per finished project; link to the live page or the repo -->
+            <a class="project-cards" href="#">
+                <hr>
+                <p>Rock Paper Scissors</p>
+                <hr>
+            </a>
+        </div>
+    </main>
 </body>
 </html>

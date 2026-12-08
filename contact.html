@@ -8,17 +8,28 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <title>Welcome to My Portfolio</title>
+    <title>Contact | Rauf Khayrullaev</title>
 </head>
 <body>
-   <section class="logoAndNavbar">
-    <h1><a class="logo" href="./skeleton.html">{...rauf}</a><span class="cursor"></span></h1>
-    <span class="navBar">
-        <a href="./skeleton.html">[ [home],</a>
-        <a href="./about.html">[about],</a>
-        <a href="./projects.html">[projects],</a>
-        <a href="./contact.html">[contact] ]</a>
-    </span>
-   </section>
+    <header class="site-header">
+        <p class="brand"><a class="logo" href="./skeleton.html">{...rauf}</a><span class="cursor" aria-hidden="true"></span></p>
+        <nav class="navbar" aria-label="Main">
+            <a href="./skeleton.html">[ "home",</a>
+            <a href="./about.html">"about",</a>
+            <a href="./projects.html">"projects",</a>
+            <a href="./contact.html" aria-current="page">"contact" ]</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <h1>Contact</h1>
+        <p>One sentence on what you want people to contact you about.</p>
+
+        <!-- TODO: replace with your real email and profile links -->
+        <ul class="contact-list">
+            <li><span>email</span><a href="mailto:you@example.com">you@example.com</a></li>
+            <li><span>github</span><a href="https://github.com/your-username">github.com/your-username</a></li>
+        </ul>
+    </main>
 </body>
 </html>
