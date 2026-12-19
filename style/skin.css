@@ -97,7 +97,7 @@ video {
 .brand {
   display: inline-flex;
   align-items: center;
-  font-size: clamp(1.1rem, 1rem + 0.5vw, 1.35rem);
+  font-size: clamp(1.3rem, 1.5rem + 0.5vw, 1.55rem);
   font-weight: 700;
   letter-spacing: -0.01em;
   color: var(--bronze);
@@ -130,7 +130,7 @@ video {
   display: flex;
   flex-wrap: wrap;
   gap: 0 var(--space-1);
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: var(--muted);
 }
 
