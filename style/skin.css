@@ -540,6 +540,12 @@ form[action*="mailto"] button:hover {
   border-color: var(--bronze-light, #d2ae74);
 }
 
+form[action*="mailto"] button:active {
+  background: var(--bg);
+  border-color: var(--bronze-light);
+  color: var(--bronze-light);
+}
+
 @media (max-width: 30em) {
   form[action*="mailto"] button {
     align-self: stretch;
