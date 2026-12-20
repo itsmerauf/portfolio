@@ -460,5 +460,89 @@ video {
     }
 }
 
+/* Contact form: works on your form HTML as-is, no extra classes needed */
+form[action*="mailto"] {
+  display: flex;
+  flex-direction: column;
+  max-width: var(--prose-max, 40rem);
+  margin-top: var(--space-4, 2.5rem);
+}
 
+form[action*="mailto"] label {
+  margin-top: var(--space-3, 1.5rem);
+  margin-bottom: 0.4rem;
+  font-size: 1rem;
+  color: var(--muted, #8d8a76);
+  transition: color 0.2s ease;
+}
+
+form[action*="mailto"] label:first-child {
+  margin-top: 0;
+}
+
+/* label turns bronze while its field is focused */
+form[action*="mailto"] label:has(+ input:focus),
+form[action*="mailto"] label:has(+ textarea:focus) {
+  color: var(--bronze-light, #d2ae74);
+}
+
+form[action*="mailto"] input,
+form[action*="mailto"] textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  font: inherit;
+  font-size: 1rem; /* 16px minimum stops iOS zooming on focus */
+  color: var(--text, #dedbcc);
+  background: var(--surface, #1c1e14);
+  border: 1px solid var(--line, #2f3222);
+  border-radius: var(--radius, 6px);
+  transition: border-color 0.2s ease;
+}
+
+form[action*="mailto"] textarea {
+  min-height: 9rem;
+  resize: vertical;
+}
+
+form[action*="mailto"] input:hover,
+form[action*="mailto"] textarea:hover {
+  border-color: var(--olive, #6b7340);
+}
+
+form[action*="mailto"] input:focus,
+form[action*="mailto"] textarea:focus {
+  outline: none;
+  border-color: var(--bronze, #b8935a);
+}
+
+/* only shows after the visitor has touched the field */
+form[action*="mailto"] input:user-invalid,
+form[action*="mailto"] textarea:user-invalid {
+  border-color: #b5654a;
+}
+
+form[action*="mailto"] button {
+  align-self: flex-start;
+  margin-top: var(--space-3, 1.5rem);
+  padding: 0.8rem 1.75rem;
+  font: inherit;
+  font-weight: 600;
+  color: var(--bg, #15160f);
+  background: var(--bronze, #b8935a);
+  border: 1px solid var(--bronze, #b8935a);
+  border-radius: var(--radius, 6px);
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+form[action*="mailto"] button:hover {
+  background: var(--bronze-light, #d2ae74);
+  border-color: var(--bronze-light, #d2ae74);
+}
+
+@media (max-width: 30em) {
+  form[action*="mailto"] button {
+    align-self: stretch;
+  }
+}
 
